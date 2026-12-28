@@ -2,6 +2,35 @@
   "version": 1,
   "episodes": [
     {
+      "slug": "describe-someone-older-than-you-whom-you-admire",
+      "title": "Describe someone older than you whom you admire",
+      "publishedAt": "2026-12-21",
+      "category": "Speaking Part 2",
+      "source": {
+        "website": "IELTS TIME",
+        "url": "https://theieltstime.com/describe-someone-older-than-you-whom-you-admire/",
+        "videoUrl": "https://www.youtube.com/watch?v=J8vxZVBzgBw"
+      },
+      "audio": null,
+      "transcriptStatus": "available",
+      "transcript": [
+        "Loading video…",
+        "Speaker: Finn",
+        "Well, the first person who comes to mind is my grandfather. He’s in his early seventies, and although he’s getting on a bit, he’s still incredibly active and independent. I’d say he’s probably one of the biggest influences in my life.",
+        "He used to run a small family business, but he’s retired now. These days, he spends most of his time gardening, reading the newspaper, and occasionally helping out with some of the younger members of our family. He’s also the kind of person who always has a bit of practical advice to offer, whether it’s about dealing with people or making important life decisions.",
+        "Personality-wise, I’d describe him as patient, down-to-earth and incredibly hard-working. He’s not particularly talkative, and he’s certainly not someone who likes showing off, but when he does speak, people tend to listen. He’s also got quite a good sense of humour, although his jokes can be a little old-fashioned sometimes!",
+        "The main reason I admire him is the way he’s dealt with difficulties throughout his life. He’s had his fair share of setbacks, especially when he was younger, but he’s never been the type to complain or feel sorry for himself. Instead, he’s always believed in working hard, taking responsibility for his decisions and making the best of whatever situation he’s in.",
+        "I think what I respect most is that he practises what he preaches. He’s always encouraged me to be independent and disciplined, but he never forces his opinions on me. Whenever I’m struggling with university work or feeling uncertain about my future, he’s someone I can turn to for advice.",
+        "So, I wouldn’t say I admire him simply because he’s my grandfather. I admire him because of the kind of person he is, and I genuinely hope that, as I get older, I can develop some of the same qualities he has.",
+        "Speaker: Blondie",
+        "Someone I really admire is my former team lead, Priya. She’s in her late thirties, so she’s about a decade older than me, and she was actually the first manager I worked under after graduating.",
+        "When I first joined the company, I was pretty overwhelmed by client politics and tight deadlines, and Priya was the person who kind of anchored me. She’s a product operations manager, so her day-to-day work basically involves keeping engineers, designers and stakeholders from talking past each other, untangling bottlenecks, and making sure launches don’t fall apart at the last minute.",
+        "Personality-wise, she’s calm without ever coming across as detached. In high-stress meetings, she has this dry sense of humour that breaks the tension immediately, and she’s remarkably direct. If a presentation is bloated or an idea isn’t going to fly, she’ll tell you straight up, though always in a way that feels constructive rather than harsh. Outside of work, she’s big on running and cooking, and she makes a point of switching off from work after seven and not responding to work messages, which was a huge eye-opener for me early on.",
+        "The main reason I admire her so much is how she handles authority. Some managers either want to control every little thing or leave you completely to your own devices. Priya was different. She’d give me room to own a project, let me make small mistakes, and then step in right before anything became irreversible. Once, when a vendor gave us an inaccurate quote and threw our timeline off, she didn’t throw me under the bus with the client. She owned the escalation, backed my prep notes, and afterwards walked me through how to renegotiate the scope next time.",
+        "Watching her balance high standards with genuine generosity made me realise I don’t have to become ruthless to move up in my career. She’s definitely someone I look up to, and if I can become even half as good a manager as she is one day, I’ll be pretty happy with myself."
+      ]
+    },
+    {
       "slug": "weather",
       "title": "Weather",
       "publishedAt": "2026-12-12",
@@ -6672,6 +6701,7 @@
     }
   ],
   "skippedUrls": [
+    "https://theieltstime.com/computers/",
     "https://theieltstime.com/describe-a-meal-you-enjoyed/",
     "https://theieltstime.com/describe-a-memorable-trip-you-have-had/",
     "https://theieltstime.com/describe-a-natural-talent-you-would-like-to-improve/",
